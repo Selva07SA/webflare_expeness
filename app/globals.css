@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --brand-blue: #3BB5F7;
+  --brand-red: #F87171;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+  min-height: 100dvh;
+  overscroll-behavior-y: none;
+}
+
+/* Smooth scrolling */
+* {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar on mobile table wrapper while keeping functionality */
+.scroll-thin::-webkit-scrollbar {
+  height: 3px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: #3BB5F7;
+  border-radius: 3px;
+}
+
+/* Number inputs - hide spinner */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
